@@ -1,0 +1,4 @@
+Course Name: Python Programming
+Instructor Name: Rahul Sharma
+Course Duration: 8 Weeks
+Course Fees: Rs. 5000
